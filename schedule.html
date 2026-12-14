@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schedule</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Youth Baseball Hub</h1>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="drills.html">Practice Drills</a></li>
+            <li><a href="equipment.html">Equipment Guide</a></li>
+            <li><a href="schedule.html">Schedule</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section>
+    <h2>Team Schedule</h2>
+
+    <button onclick="filterSchedule('all')">All</button>
+    <button onclick="filterSchedule('practice')">Practices</button>
+    <button onclick="filterSchedule('game')">Games</button>
+
+    <div class="card schedule-item practice">
+        <h3>Saturday Practice</h3>
+        <p>Saturday - 9:00 AM</p>
+    </div>
+
+    <div class="card schedule-item game">
+        <h3>League Game</h3>
+        <p>Tuesday - 6:00 PM</p>
+    </div>
+
+    <div class="card schedule-item practice">
+        <h3>Batting Practice</h3>
+        <p>Thursday - 5:30 PM</p>
+    </div>
+
+    <div class="card schedule-item game">
+        <h3>Tournament Game</h3>
+        <p>Sunday - 2:00 PM</p>
+    </div>
+
+</section>
+
+<footer>
+    <p>&copy; 2026 Youth Baseball Hub</p>
+</footer>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
