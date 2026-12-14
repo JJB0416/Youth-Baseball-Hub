@@ -155,10 +155,11 @@ section h2 {
 }
 
 .hero-image {
+    display: block;
     width: 100%;
     max-width: 800px;
     border-radius: 10px;
-    margin-bottom: 20px;
+    margin: 0 auto 20px auto;
 }
 
 button {
